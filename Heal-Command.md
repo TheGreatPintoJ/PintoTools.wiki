@@ -1,5 +1,4 @@
-# Heal Command
-
+## Overview
 Restores health to yourself or another player.
 
 ## Usage
