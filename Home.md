@@ -1,2 +1,3 @@
 Welcome to the PintoTools wiki!
-Navigate using the sidebar
+
+The various commands are in the Pages sidebar
